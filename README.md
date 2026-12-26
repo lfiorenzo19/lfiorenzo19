@@ -15,7 +15,8 @@
 
 ## About me
 
-I'm based in Buenos Aires and work where data, finance and code meet: dashboards, data processing and AI agents that take over routine tasks.
+I ran a family business before moving into tech, so I look at data from both sides: the code behind it and the decisions it supports. My main interests are data analysis, process automation and applied AI.
+I also enjoy sharing what I learn. As a Teaching Assistant for Computer Architecture at UTN, I supported students in a course I had recently completed myself. That experience taught me to explain technical topics clearly, which is just as useful when helping a team adopt a new way of working.
 
 ## Tech stack
 
