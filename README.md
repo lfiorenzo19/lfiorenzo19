@@ -1,19 +1,46 @@
-Hi, I'm Leonardo
+<div align="center">
 
-I automate the reports nobody wants to build by hand.
+# Leonardo Fiorenzo
 
-Systems Engineering student at UTN (Buenos Aires) and Automation Intern, working where data, finance and code meet.
+**Systems Engineering Student at UTN | Automation Intern**
 
-What I work with
-Data and BI: Qlik Sense, KNIME, SAP, Excel
-Code: C++, JavaScript, Python (getting there)
-Databases: MySQL
-AI: Copilot agents that take over routine tasks
-Things I've built
-ANSI C analyzer: lexical, syntax and semantic analysis with Flex and Bison. Team project.
-Bomberman: object-oriented game in Wollok, with polymorphism doing the heavy lifting. Team project.
-Landing pages: static sites for small businesses, in plain HTML, CSS and JavaScript.
-Next on my list
+*Combining software engineering and business knowledge to analyze data and automate processes*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/leonardo-fiorenzo-2a66251bb/)
+[![Email](https://img.shields.io/badge/Email-444444?style=flat-square)](mailto:leofiorenzo9@gmail.com)
+
+</div>
+
+---
+
+## About me
+
+I'm based in Buenos Aires and work where data, finance and code meet: dashboards, data processing and AI agents that take over routine tasks.
+
+## Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Data and BI** | Qlik Sense, KNIME, Microsoft Excel |
+| **ERP** | SAP |
+| **Programming** | C++, JavaScript, Python (basic) |
+| **Databases** | MySQL |
+| **Automation and AI** | Copilot agents |
+| **Version control** | Git, GitHub |
+
+## Projects
+
+| Project | Description | Built with |
+| :--- | :--- | :--- |
+| **ANSI C Analyzer** | Lexical, syntax and semantic analysis of C code. Team project. | `C` `Flex` `Bison` |
+| **Bomberman** | Object-oriented game built around polymorphism. Team project. | `Wollok` |
+| **Landing pages** | Static websites for small businesses. | `HTML` `CSS` `JavaScript` |
+
+## Currently focused on
+
+- Advanced SQL
+- Python for data analysis
+- Process automation with Power Automate
 
 Deeper SQL, Python for data analysis and Power Automate.
 
