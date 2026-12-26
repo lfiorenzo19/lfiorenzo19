@@ -24,7 +24,7 @@ I also enjoy sharing what I learn. As a Teaching Assistant for Computer Architec
 | :--- | :--- |
 | **Data and BI** | Qlik Sense, KNIME, Microsoft Excel |
 | **ERP** | SAP |
-| **Programming** | C++, JavaScript, Python (basic) |
+| **Programming** | C++, JavaScript, Python |
 | **Databases** | MySQL |
 | **Automation and AI** | Copilot agents |
 | **Version control** | Git, GitHub |
